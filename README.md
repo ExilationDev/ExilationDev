@@ -1,6 +1,4 @@
-# :shipit: I am a game developer who is learning how to compose music
-> [!TIP]
-> **Procrastination in programming** is okay, as long as you know what you're doing.
+# :wave: Just your casual game developer, designer, and artist
 ```java
 System.out.println(String.format("Hello, %2$s! This is %s speaking!", "ExilationDev", "World"));
 ```
