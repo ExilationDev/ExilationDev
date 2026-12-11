@@ -22,9 +22,7 @@ print("Hello, {obj}! This is {name} speaking!".format(name = "ExilationDev", obj
 | **Lua**<br/> • Love2D | Game Development | |  |
 
 ## :eyes: Data Structures and Algorithms Roadmap Progress
-[![Codeforces](https://codeforces-stats-vlx.vercel.app/api/card?username=crazy_exilation&theme=dark)](https://codeforces.com/profile/crazy_exilation)<br>
 [![Leetcode](https://leetcard.jacoblin.cool/ExilationDev?theme=dark&font=Roboto%20Mono&ext=heatmap)](https://leetcode.com/u/exilationdev/)<br>
-[![Codewars](https://www.codewars.com/users/ExilationDev/badges/large)](https://www.codewars.com/users/ExilationDev)
 
 ## :link: Links
 Check out my [itch.io page](https://exilation.itch.io/)! I usually put my game projects there.\
