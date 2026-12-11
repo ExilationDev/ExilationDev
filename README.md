@@ -12,14 +12,14 @@ print("Hello, {obj}! This is {name} speaking!".format(name = "ExilationDev", obj
 > `Hello, World! This is ExilationDev speaking!`
 
 ## :eyes: Skills
-| Programming Language | Utilization | IDE(s) | Certificates |
+| Programming Language | Utilization | Key Projects | Certificates |
 | :--- | :--- | :--- | :--- |
-| **JavaScript**<br/> • Node.js<br/> • Express.js<br/> • Electron | Full-Stack Web Development | Visual Studio Code<br/>WebStorm |  |
-| **Python** | Data Science | Visual Studio Code<br/>PyCharm | [<img src="https://github.com/ExilationDev/ExilationDev/blob/main/assets/images/mimo_badge.png" alt="Mimo: Python Basics" width="10">](https://github.com/ExilationDev/ExilationDev/blob/main/assets/certificates/mimo-python-cert.pdf) [<img src="https://github.com/ExilationDev/ExilationDev/blob/main/assets/images/mimo_badge.png" alt="Mimo: Python Basics" width="10">](https://github.com/ExilationDev/ExilationDev/blob/main/assets/certificates/mimo-python-engineer-cert.pdf) |
-| **Java**<br/> • libGDX<br/> • Swing | Game Development<br/>Software Development | Visual Studio Code<br/>Apache NetBeans<br/>Eclipse<br/>IntelliJ IDEA |  |
-| **C#**<br/> • ASP.NET<br/> • Unity<br/> • Avalonia<br/> • MonoGame | Game Development<br/>Software Development | Visual Studio Community<br/>Visual Studio Code |  |
-| **Lua**<br/> • Love2D | Game Development | Visual Studio Code |  |
-| **ActionScript 3.0** | *Conceptual* Game Development | Flash's Built-in Code Editor<br/>Visual Studio Code |  |
+| **C#**<br/> • ASP.NET<br/> • Unity<br/> • Avalonia<br/> • MonoGame | Game Development<br/>Software Development | [Algorithma](https://github.com/ExilationDev/Algorithma)<br/>[Lights Out](https://github.com/ExilationDev/LightsOut)<br/>[10 Seconds Until Liftoff](https://exilation.itch.io/10-seconds-until-liftoff)<br/>[Out of Bounds!](https://exilation.itch.io/out-of-bounds)<br/>[Doorbell](https://exilation.itch.io/doorbell)<br/>[Escape the Inevitable](https://exilation.itch.io/eti) |  |
+| **Java**<br/> • libGDX<br/> • Swing | Game Development<br/>Software Development | [Exilation's Sorting Algorithm Visualizer](https://github.com/ExilationDev/sorting-algorithm-visualizer-java)<br/>[School Records Manager](https://github.com/ExilationDev/Simple-School-Records-Manager) |  |
+| **JavaScript**<br/> • Node.js<br/> • Express.js<br/> • Electron | Full-Stack Web Development | [Dodge the Anvils!](https://lunarazie.itch.io/dodge-the-anvils)<br/>[My Portfolio](https://exilation.dev) |  |
+| **ActionScript 3.0** | *Conceptual* Game Development | [Avigdor Corporation](https://github.com/ExilationDev/Avigdor-Corporation)<br/> |  |
+| **Python** | Data Science | | [<img src="https://github.com/ExilationDev/ExilationDev/blob/main/assets/images/mimo_badge.png" alt="Mimo: Python Basics" width="10">](https://github.com/ExilationDev/ExilationDev/blob/main/assets/certificates/mimo-python-cert.pdf) [<img src="https://github.com/ExilationDev/ExilationDev/blob/main/assets/images/mimo_badge.png" alt="Mimo: Python Basics" width="10">](https://github.com/ExilationDev/ExilationDev/blob/main/assets/certificates/mimo-python-engineer-cert.pdf) |
+| **Lua**<br/> • Love2D | Game Development | |  |
 
 ## :eyes: Data Structures and Algorithms Roadmap Progress
 [![Codeforces](https://codeforces-stats-vlx.vercel.app/api/card?username=crazy_exilation&theme=dark)](https://codeforces.com/profile/crazy_exilation)<br>
